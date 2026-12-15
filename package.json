@@ -1,0 +1,8 @@
+{
+  "name": "remove-anything",
+  "version": "0.2.0",
+  "type": "module",
+  "bin": { "remove-anything": "./cli.js" },
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}
